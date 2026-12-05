@@ -53,7 +53,7 @@ function layout({ lang, page, title, description, body }) {
 </head>
 <body>
 <header class="top">
-<a class="brand" href="${path('', lang)}">Ka<span>PP</span>S</a>
+<a class="brand" href="${path('', lang)}" aria-label="KaPPS">Ka<span>PP</span>S</a>
 <nav>${nav}<a href="${path(page, t.other)}" hreflang="${t.other}" lang="${t.other}">${t.otherName}</a></nav>
 </header>
 <main>
