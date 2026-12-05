@@ -1,0 +1,4 @@
+# KaPPS — app-ads.txt (Kitty Bazaar, AdMob)
+# Yayıncı kimliği gelince aşağıdaki satırın başındaki "# " işaretini silin ve pub-XXXXXXXXXXXXXXXX yerine
+# AdMob → Ayarlar → Hesap bilgileri → Yayıncı kimliği değerini yazın.
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

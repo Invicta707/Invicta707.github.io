@@ -1,0 +1,110 @@
+/* KaPPS — renkler ve fontlar Kitty Bazaar sanat yönüyle aynı (ART_DIRECTION.md).
+   Fontlar: Baloo 2 + Nunito, SIL OFL 1.1 (assets/fonts/OFL-*.txt), yerel dosyalar. */
+@font-face { font-family: 'Baloo 2'; font-weight: 700; font-display: swap; src: url('fonts/baloo-2-latin-ext-700-normal.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0, U+A720-A7FF; }
+@font-face { font-family: 'Baloo 2'; font-weight: 700; font-display: swap; src: url('fonts/baloo-2-latin-700-normal.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Baloo 2'; font-weight: 800; font-display: swap; src: url('fonts/baloo-2-latin-ext-800-normal.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0, U+A720-A7FF; }
+@font-face { font-family: 'Baloo 2'; font-weight: 800; font-display: swap; src: url('fonts/baloo-2-latin-800-normal.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Nunito'; font-weight: 400; font-display: swap; src: url('fonts/nunito-latin-ext-400-normal.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0, U+A720-A7FF; }
+@font-face { font-family: 'Nunito'; font-weight: 400; font-display: swap; src: url('fonts/nunito-latin-400-normal.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Nunito'; font-weight: 700; font-display: swap; src: url('fonts/nunito-latin-ext-700-normal.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0, U+A720-A7FF; }
+@font-face { font-family: 'Nunito'; font-weight: 700; font-display: swap; src: url('fonts/nunito-latin-700-normal.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Nunito'; font-weight: 800; font-display: swap; src: url('fonts/nunito-latin-ext-800-normal.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0, U+A720-A7FF; }
+@font-face { font-family: 'Nunito'; font-weight: 800; font-display: swap; src: url('fonts/nunito-latin-800-normal.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+:root {
+  --ink: #4a2a14;
+  --ink-dark: #2a1408;
+  --cream: #fffaf0;
+  --cream-mid: #fbecd2;
+  --cream-edge: #e3c79c;
+  --cinnamon: #e3782a;
+  --cinnamon-dark: #93400f;
+  --saffron: #f7c835;
+  --saffron-dark: #a86a0c;
+  --tile: #2a62b8;
+  --wood: #b9793f;
+  --sky-top: #f6c89a;
+  --sky-mid: #c9787a;
+  --sky-low: #5a3a6e;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  font: 400 17px/1.6 'Nunito', system-ui, sans-serif;
+  color: var(--ink);
+  background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 55%, var(--sky-low) 100%) fixed;
+}
+a { color: var(--tile); font-weight: 700; }
+a:hover { color: var(--cinnamon-dark); }
+h1, h2, h3 { font-family: 'Baloo 2', 'Nunito', sans-serif; font-weight: 800; line-height: 1.15; margin: 0 0 .4em; }
+h1 { font-size: clamp(2rem, 6vw, 2.8rem); }
+h2 { font-size: 1.45rem; margin-top: 1.6em; }
+h3 { font-size: 1.15rem; margin-top: 1.2em; }
+
+.top {
+  max-width: 860px; margin: 0 auto; padding: 18px 20px 0;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+}
+.brand {
+  font: 800 1.7rem/1 'Baloo 2', sans-serif; color: var(--cream); text-decoration: none;
+  text-shadow: 0 2px 0 rgba(42, 20, 8, .35);
+}
+.brand:hover { color: var(--cream); }
+.brand span { color: var(--saffron); }
+.top nav { display: flex; gap: 14px; flex-wrap: wrap; }
+.top nav a { color: var(--cream); text-decoration: none; text-shadow: 0 1px 0 rgba(42, 20, 8, .35); }
+.top nav a:hover { text-decoration: underline; }
+
+main { max-width: 860px; margin: 0 auto; padding: 20px; }
+.card {
+  background: var(--cream);
+  border: 3px solid var(--cream-edge);
+  border-radius: 22px;
+  padding: clamp(20px, 4vw, 36px);
+  box-shadow: 0 6px 0 rgba(42, 20, 8, .18), 0 14px 30px rgba(42, 20, 8, .22);
+}
+.card + .card { margin-top: 22px; }
+.hero h1 { text-shadow: 0 2px 0 rgba(74, 42, 20, .15); }
+.lead { font-size: 1.1rem; }
+.muted { color: #7a5a3e; font-size: .95rem; }
+
+.app {
+  display: grid; grid-template-columns: 112px 1fr; gap: 20px; align-items: center;
+  background: var(--cream-mid); border-radius: 18px; padding: 18px; margin-top: 18px;
+}
+.app img { width: 112px; height: 112px; border-radius: 24px; box-shadow: 0 4px 0 rgba(42, 20, 8, .2); }
+.app h2 { margin: 0 0 .2em; }
+.app p { margin: 0 0 .6em; }
+
+.btn {
+  display: inline-block; text-decoration: none; font: 800 1.05rem/1 'Baloo 2', sans-serif;
+  padding: 12px 20px 10px; border-radius: 14px; color: var(--cream);
+  background: var(--cinnamon); box-shadow: 0 4px 0 var(--cinnamon-dark);
+}
+.btn:hover { color: var(--cream); filter: brightness(1.05); }
+.btn.soon { background: var(--wood); box-shadow: 0 4px 0 #6e4020; cursor: default; }
+.links { display: flex; gap: 10px 18px; flex-wrap: wrap; align-items: center; margin-top: 6px; }
+
+.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 18px 0 6px; }
+.shots img { width: 100%; height: auto; border-radius: 16px; border: 3px solid var(--cream-edge); }
+
+.doc h2 { border-top: 2px dashed var(--cream-edge); padding-top: .8em; }
+.doc table { border-collapse: collapse; width: 100%; font-size: .95rem; margin: .6em 0 1em; }
+.doc th, .doc td { text-align: left; vertical-align: top; padding: 8px 10px; border: 1px solid var(--cream-edge); }
+.doc th { background: var(--cream-mid); font-weight: 800; }
+.doc li { margin: .25em 0; }
+.table-wrap { overflow-x: auto; }
+.note { background: var(--cream-mid); border-left: 5px solid var(--saffron); border-radius: 10px; padding: 10px 14px; }
+
+footer { max-width: 860px; margin: 0 auto; padding: 8px 20px 36px; color: var(--cream); font-size: .92rem; }
+footer a { color: var(--cream); }
+
+@media (max-width: 560px) {
+  body { font-size: 16px; }
+  .app { grid-template-columns: 72px 1fr; gap: 14px; }
+  .app img { width: 72px; height: 72px; border-radius: 16px; }
+  .shots { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+}
